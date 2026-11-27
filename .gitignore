@@ -1,0 +1,17 @@
+# Xcode build output and personal state
+build/
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+IDEWorkspaceChecks.plist
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+._*
+
+# Temporary files
+*.tmp
+*.swp
+*~
